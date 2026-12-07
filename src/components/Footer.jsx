@@ -29,9 +29,9 @@ export default function Footer() {
             © {new Date().getFullYear()} Granito. Todos los derechos reservados.
           </Typography>
 
-          <Box sx={{ display: 'flex', alignItems: 'center', gap: 3 }}>
+          <Box sx={{ display: 'flex', alignItems: 'center', gap: 3, flexWrap: 'wrap' }}>
             <Box
-              component="a" href="/politica-de-privacidad"
+              component="a" href="/privacidad"
               sx={{
                 fontSize: '0.82rem', fontWeight: 600, color: colors.textOnDarkMuted,
                 textDecoration: 'none',
@@ -39,6 +39,17 @@ export default function Footer() {
               }}
             >
               Política de Privacidad
+            </Box>
+
+            <Box
+              component="a" href="/condiciones"
+              sx={{
+                fontSize: '0.82rem', fontWeight: 600, color: colors.textOnDarkMuted,
+                textDecoration: 'none',
+                '&:hover': { color: colors.accentSoft },
+              }}
+            >
+              Condiciones del Servicio
             </Box>
 
             <Box

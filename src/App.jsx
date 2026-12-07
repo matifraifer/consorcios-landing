@@ -8,6 +8,7 @@ import Contact from './components/Contact'
 import Footer from './components/Footer'
 import PrivacyPolicy from './components/PrivacyPolicy'
 import Survey from './components/Survey'
+import TermsOfService from './components/TermsOfService'
 
 export default function App() {
   const path = window.location.pathname
@@ -21,14 +22,19 @@ export default function App() {
     )
   }
 
-  const isPrivacyPolicy = path === '/politica-de-privacidad'
+  const legalPages = {
+    '/privacidad': PrivacyPolicy,
+    '/politica-de-privacidad': PrivacyPolicy,
+    '/condiciones': TermsOfService,
+  }
+  const LegalContent = legalPages[path.replace(/\/+$/, '')]
 
   return (
     <>
       <Navbar />
       <main>
-        {isPrivacyPolicy ? (
-          <PrivacyPolicy />
+        {LegalContent ? (
+          <LegalContent />
         ) : (
           <>
             <Hero />
