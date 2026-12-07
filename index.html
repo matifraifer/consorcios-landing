@@ -11,7 +11,22 @@
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   </head>
   <body>
-    <div id="root"></div>
+    <!-- El contenido estático de #root es para quien lee el HTML sin ejecutar
+         JavaScript (Google, buscadores). React lo reemplaza al cargar.
+         scripts/prerender-legal.mjs reemplaza lo que está entre los marcadores
+         static-content para generar /privacidad y /condiciones. -->
+    <div id="root"><!--static-content-->
+      <main style="max-width:760px;margin:0 auto;padding:48px 24px;font-family:Poppins,Helvetica,Arial,sans-serif;color:#142B21;line-height:1.7">
+        <h1>Granito</h1>
+        <p>Granito es una plataforma para la administración de consorcios y la gestión inmobiliaria: expensas, liquidaciones, cobros online, avisos y reclamos para consorcios; propiedades, contactos, seguimientos y contratos de alquiler para inmobiliarias.</p>
+        <p><a href="https://app.granito.com.ar/login">Ingresar a la aplicación</a></p>
+        <nav>
+          <a href="/privacidad">Política de Privacidad</a> ·
+          <a href="/condiciones">Condiciones del Servicio</a> ·
+          <a href="mailto:matiasfraifer14@gmail.com">matiasfraifer14@gmail.com</a>
+        </nav>
+      </main>
+    <!--/static-content--></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
